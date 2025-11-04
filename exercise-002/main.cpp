@@ -4,6 +4,9 @@
 #include "CLI/CLI.hpp"
 #include "config.h"
 
+
+int globalVar = 1;
+
 auto main(int argc, char **argv) -> int
 {
     /**
@@ -28,6 +31,7 @@ auto main(int argc, char **argv) -> int
      */
     fmt::print("Hello, {}!\n", app.get_name());
 
+    fmt::print("Global variable value: {}\n", globalVar);
     /* INSERT YOUR CODE HERE */
 
     return 0; /* exit gracefully*/
